@@ -121,6 +121,26 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   border-color: var(--yellow);
 }
 .nav a.join { background: var(--teal); color: var(--indigo); }
+/* "Soon" pill on the Merch nav tab (merch.html is Coming soon). */
+.nav a .soon {
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 800;
+  line-height: 1;
+  background: var(--yellow);
+  color: var(--indigo);
+  border: 2px solid var(--indigo);
+  border-radius: 999px;
+  padding: .15rem .45rem;
+  margin-left: .25rem;
+  vertical-align: .1em;
+}
+/* On the Merch page itself the link is yellow, so the pill goes indigo. */
+.nav a[aria-current="page"] .soon {
+  background: var(--indigo);
+  color: var(--cream);
+}
+
 .nav a.join:hover { background: #00b5af; }
 
 /* On phones the two-row header would eat ~110px of sticky viewport —
